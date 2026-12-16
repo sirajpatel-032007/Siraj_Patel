@@ -7,7 +7,7 @@ export default function Projects() {
       description: 'An AI-powered conversational agent using the Gemini API. Integrates custom web-scraping to extract LinkedIn profile bios and map real-time personalized response drafting.',
       tags: ['Gemini API', 'React', 'Node.js', 'Web Scraping'],
       links: {
-        github: 'https://github.com/sirajpatel-032007-ai',
+        github: 'https://github.com/sirajpatel-032007',
         demo: '#'
       }
     },
@@ -16,7 +16,7 @@ export default function Projects() {
       description: 'A comprehensive academic portal for college management, featuring role-based dashboards, grades entry pipelines, course registrations, and automated PDF report compilation.',
       tags: ['MongoDB', 'Express.js', 'React', 'Node.js'],
       links: {
-        github: 'https://github.com/sirajpatel-032007-ai',
+        github: 'https://github.com/sirajpatel-032007',
         demo: '#'
       }
     },
@@ -25,7 +25,7 @@ export default function Projects() {
       description: 'An emergency response coordination hub connecting regional relief teams. Provides real-time resource mapping, crisis report queues, and live SOS alert distribution.',
       tags: ['Full Stack', 'Socket.io', 'Node.js', 'SQL'],
       links: {
-        github: 'https://github.com/sirajpatel-032007-ai',
+        github: 'https://github.com/sirajpatel-032007',
         demo: '#'
       }
     },
@@ -34,7 +34,7 @@ export default function Projects() {
       description: 'The core codebase repository for Autocept startups. Drives automated client lead qualification, pipeline updates, and dynamic web app deployments using agentic workflows.',
       tags: ['AI Agents', 'Vite React', 'Workflow Automation', 'API integration'],
       links: {
-        github: 'https://github.com/sirajpatel-032007-ai',
+        github: 'https://github.com/sirajpatel-032007',
         demo: 'https://www.linkedin.com/company/autocept'
       }
     }
