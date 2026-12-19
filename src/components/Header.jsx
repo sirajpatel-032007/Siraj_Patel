@@ -8,7 +8,7 @@ export default function Header() {
 
   const navItems = [
     { id: 'hero', label: 'Home' },
-    { id: 'about', label: 'Story' },
+    { id: 'about', label: 'About' },
     { id: 'skills', label: 'Skills' },
     { id: 'projects', label: 'Projects' },
     { id: 'experience', label: 'Experience' },

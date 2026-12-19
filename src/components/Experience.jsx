@@ -2,17 +2,17 @@ import './Experience.css';
 
 export default function Experience() {
   const experiences = [
-    {
-      role: 'Co-Founder',
-      company: 'Autocept',
-      period: '2026',
-      description: 'Co-founded Autocept, a software startup specializing in building state-of-the-art web applications integrated with process automation and agentic AI systems.',
-      achievements: [
-        'Co-developed automation workflows and integrated them with web app backends.',
-        'Built modern, responsive client portals with custom styling and controls.',
-        'Collaborated on system design, database configurations, and deployment strategies.'
-      ]
-    },
+    // {
+    //   role: 'Co-Founder',
+    //   company: 'Autocept',
+    //   period: '2026',
+    //   description: 'Co-founded Autocept, a software startup specializing in building state-of-the-art web applications integrated with process automation and agentic AI systems.',
+    //   achievements: [
+    //     'Co-developed automation workflows and integrated them with web app backends.',
+    //     'Built modern, responsive client portals with custom styling and controls.',
+    //     'Collaborated on system design, database configurations, and deployment strategies.'
+    //   ]
+    // },
     {
       role: 'Hackathon Participant & AI Developer',
       company: 'SIH, Impacthon, Odoo & AI Projects',

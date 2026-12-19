@@ -3,30 +3,30 @@ import './Projects.css';
 export default function Projects() {
   const projects = [
     {
-      title: 'Neural AI Chatbox',
-      description: 'An AI-powered conversational agent using the Gemini API. Integrates custom web-scraping to extract LinkedIn profile bios and map real-time personalized response drafting.',
-      tags: ['Gemini API', 'React', 'Node.js', 'Web Scraping'],
+      title: 'Neural_Chatbot',
+      description: 'A Python chatbot using a neural network for intent recognition, plus an advanced version powered by a language model.',
+      tags: ['Gemini API','python','scikit-learn','Ollama'],
       links: {
-        github: 'https://github.com/sirajpatel-032007',
-        demo: '#'
+        github: 'https://github.com/sirajpatel-032007/Neural_Chatbot',
+        demo: 'c:/Users/dell/Videos/Screen Recordings/Screen Recording 2026-12-18 092105.mp4'
       }
     },
     {
-      title: 'University Software System',
-      description: 'A comprehensive academic portal for college management, featuring role-based dashboards, grades entry pipelines, course registrations, and automated PDF report compilation.',
-      tags: ['MongoDB', 'Express.js', 'React', 'Node.js'],
+      title: 'EduSuccess AI System',
+      description: 'EduSuccess AI is an advanced, explainable multi-agent artificial intelligence platform designed to identify students at risk of dropping out before failure occurs, and orchestrate automated, closed-loop interventions.',
+      tags: ['MongoDB', 'Express.js', 'React', 'Node.js','Tailwind css','vite config'],
       links: {
-        github: 'https://github.com/sirajpatel-032007',
-        demo: '#'
+        github: 'https://github.com/sirajpatel-032007/Eduseccess',
+        demo: 'https://eduguard-ai-xil3.onrender.com'
       }
     },
     {
-      title: 'Disaster Management System',
-      description: 'An emergency response coordination hub connecting regional relief teams. Provides real-time resource mapping, crisis report queues, and live SOS alert distribution.',
-      tags: ['Full Stack', 'Socket.io', 'Node.js', 'SQL'],
+      title: 'Real-Time Face Distance Scanner',
+      description: 'I built a computer vision project that uses a webcam to estimate, in real time, how far your face is from the camera, and alerts you when you get too close.',
+      tags: ['python', 'openCV(5 vs 4)', 'ComputerVision', 'Machine-learning'],
       links: {
-        github: 'https://github.com/sirajpatel-032007',
-        demo: '#'
+        github: 'https://github.com/sirajpatel-032007/Real_Time_Face_Distance',
+        demo: 'c:/Users/dell/Videos/Screen Recordings/Screen Recording 2026-12-18 120844.mp4'
       }
     },
     {
@@ -35,7 +35,16 @@ export default function Projects() {
       tags: ['AI Agents', 'Vite React', 'Workflow Automation', 'API integration'],
       links: {
         github: 'https://github.com/sirajpatel-032007',
-        demo: 'https://www.linkedin.com/company/autocept'
+        demo: '#'
+      }
+    },
+    {
+      title: 'Vehicle Speed Detection',
+      description: 'Detects and tracks vehicles in road video with YOLO26m and ByteTrack, and estimates their speed using a perspective transform.',
+      tags: ['Python', 'YOLO26', 'OpenCV', 'ByteTrack'],
+      links: {
+        github: 'https://github.com/sirajpatel-032007/vehicle_speed_detection',
+        demo: 'E:/mega_project2_jarvis/mega_project/output_video.mp4'
       }
     }
   ];

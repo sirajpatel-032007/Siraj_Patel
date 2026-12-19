@@ -81,8 +81,7 @@ export default function Hero() {
             <span className="typewriter-cursor">|</span>
           </div>
           <p className="hero-description">
-            A passionate second-year Computer Engineering student building state-of-the-art web applications with 
-            cutting-edge automation and AI agents. Co-founder of <strong>Autocept</strong>.
+            Hi, I'm Siraj. I'm an aspiring AI/ML engineer with hands-on Python projects, from games to chatbots, plus NPTEL and SIH experience. I'm open to internships and entry-level AI/ML roles.
           </p>
           <div className="hero-ctas">
             <a href="#projects" className="btn-glow" onClick={(e) => scrollToSection(e, 'projects')}>

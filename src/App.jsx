@@ -98,7 +98,7 @@ export default function App() {
 
       {/* Footer */}
       <footer className="footer-panel">
-        <p>&copy; {new Date().getFullYear()} Vraj Patel. All rights reserved.</p>
+        <p>&copy; {new Date().getFullYear()} Siraj Patel. All rights reserved.</p>
         <p className="footer-built">Built with React, Three.js & GSAP</p>
       </footer>
     </>
